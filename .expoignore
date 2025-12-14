@@ -1,0 +1,3 @@
+# Ignore app folder for Expo Router
+# This project uses React Navigation, not Expo Router
+app

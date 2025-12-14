@@ -1,0 +1,124 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+package-lock.json
+yarn.lock
+
+# Environment Variables - ALL env files including examples with credentials
+.env
+.env.*
+*.env
+.env.example
+**/.env
+**/.env.*
+**/*.env
+**/.env.example
+
+# Debug & Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.log
+
+# React Native / Expo
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+android/app/build/
+android/.gradle/
+android/app/release/
+ios/build/
+ios/Pods/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+project.xcworkspace
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Build
+build/
+dist/
+out/
+.next/
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.project
+.classpath
+.settings/
+.loadpath
+.externalToolBuilders/
+
+# OS Generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE_BIN/
+
+# Temporary & Cache
+*.tmp
+*.temp
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.OLD_BACKUP
+*~
+
+# Windows specific
+%ProgramData%/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Documentation (generated)
+CURSIVE_SVG_PATH_OUTPUT.md
+EXPO_FIXES.md
+measure-path-length.html
+cursive-path-preview.html
+node_modules

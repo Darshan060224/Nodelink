@@ -1,0 +1,87 @@
+/**
+ * web-style.css
+ * CSS styles that are applied only in the web version of the app
+ * These are loaded through the webpack config and only apply on web platform
+ */
+
+/* Reset and global styles */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Root element styles */
+#root {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+/* Make sure scrollbars are nicer looking on web */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Add responsive adjustments */
+@media (min-width: 768px) {
+  /* Tablet and desktop styles */
+  .app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* Improve chat layout */
+  .chat-screen {
+    display: flex;
+    height: 100%;
+  }
+  
+  .chat-sidebar {
+    width: 280px;
+    border-right: 1px solid #eee;
+  }
+  
+  .chat-main {
+    flex: 1;
+  }
+}
+
+/* Improve input fields for web */
+input, textarea {
+  font-size: 16px !important; /* Prevent zoom on iOS */
+}
+
+/* Fix video elements */
+video {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* Fix map elements */
+.map-container {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Add light box shadow to cards for depth on web */
+.card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
